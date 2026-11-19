@@ -56,7 +56,7 @@ Estudante de Análise e Desenvolvimento de Sistemas na Universidade Católica do
         height="30px"
         width="30px"
         style="padding-right: 10px;"
-        src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/960px-Postgresql_elephant.svg.png"
+        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/3840px-Postgresql_elephant.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
     />
     <img
         align="center" 
