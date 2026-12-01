@@ -2,7 +2,13 @@
 
 ### <div align=center> **`Desenvolvedor Back-End`**</div>
 
-Estudante de Análise e Desenvolvimento de Sistemas na Universidade Católica do Salvador (UCSAL), cursando o 5º semestre. Já apliquei o que aprendi em projetos práticos com Java, Spring Boot e Python. Meu foco é evoluir como desenvolvedor backend, construindo soluções que resolvam problemas reais.
+Estudante de Análise e Desenvolvimento de Sistemas na Universidade Católica do Salvador (UCSAL), cursando o 5º semestre, com foco em desenvolvimento backend.
+
+Na faculdade, desenvolvi uma aplicação com Java, Spring Boot e React em arquitetura MVC e depois a migrei para microsserviços, usando Eureka como service discovery e um API Gateway. Também estudei o modelo C4 para representar arquiteturas de software.
+
+Como estagiário de TI, desenvolvo aplicativos no AppSheet, criei uma automação em Python e uso o Claude Code no dia a dia. Também atuei como monitor de Lógica de Programação e Algoritmos.
+
+Busco uma oportunidade como desenvolvedor backend júnior, construindo soluções que resolvam problemas reais.
 
 ### 🤖 Linguagens e Tecnologias
 <div style="display: inline_block"><br>
